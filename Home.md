@@ -22,3 +22,9 @@ MYSQL REPLICATION INFO:
 
 TERRAFORM: 
   https://www.terraform.io/docs/commands/state/pull.html
+
+PROMETHEUS INSTALATION:
+ https://itnext.io/kubernetes-monitoring-with-prometheus-in-15-minutes-8e54d1de2e13 
+
+Kubernettes: 
+   https://www.youtube.com/watch?v=6XN6LEzsQTQ&index=3&list=PLbG4OyfwIxjFE5Ban_n2JdGad4EDWmisR 
