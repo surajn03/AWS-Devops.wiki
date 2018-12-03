@@ -14,3 +14,11 @@ SOLR RPLICATION:
 MONGO DB:
   https://university.mongodb.com/courses/catalog
 
+CENTOS INFO:
+  https://www.rosehosting.com/blog/how-to-create-a-sudo-user-on-centos-7/
+
+MYSQL REPLICATION INFO:
+ https://dev.mysql.com/doc/refman/8.0/en/privileges-provided.html#priv_replication-slave-admin
+
+TERRAFORM: 
+  https://www.terraform.io/docs/commands/state/pull.html
